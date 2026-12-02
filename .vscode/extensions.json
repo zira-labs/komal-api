@@ -1,0 +1,16 @@
+
+{
+    "recommendations": [
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "ms-python.debugpy",
+        "ms-python.vscode-python-envs",
+        "ms-python.mypy-type-checker",
+        "charliermarsh.ruff",
+        "eamodio.gitlens",
+        "usernamehw.errorlens",
+        "redhat.vscode-yaml",
+        "tamasfe.even-better-toml",
+        "PKief.material-icon-theme",
+    ]
+}

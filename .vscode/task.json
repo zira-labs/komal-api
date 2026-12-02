@@ -1,0 +1,56 @@
+
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Python: Install dependencies",
+            "type": "shell",
+            "command": "poetry install",
+            "problemMatcher": []
+        },
+        {
+            "label": "Python: Run tests",
+            "type": "shell",
+            "command": "poetry run pytest -v",
+            "group": {
+                "kind": "test",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Python: Coverage",
+            "type": "shell",
+            "command": "poetry run pytest --cov=src --cov-report=term-missing",
+            "problemMatcher": []
+        },
+        {
+            "label": "Python: Lint",
+            "type": "shell",
+            "command": "poetry run ruff check .",
+            "problemMatcher": []
+        },
+        {
+            "label": "Python: Format",
+            "type": "shell",
+            "command": "poetry run ruff format .",
+            "problemMatcher": []
+        },
+        {
+            "label": "Python: Type checking",
+            "type": "shell",
+            "command": "poetry run mypy src",
+            "problemMatcher": []
+        },
+        {
+            "label": "Python: Quality checks",
+            "dependsOrder": "sequence",
+            "dependsOn": [
+                "Python: Lint",
+                "Python: Type checking",
+                "Python: Run tests"
+            ],
+            "problemMatcher": []
+        }
+    ]
+}
